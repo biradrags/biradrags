@@ -56,4 +56,4 @@ I think about uptime and failure modes, not just features.
 
 ---
 
-Telegram: [@biradrags](https://t.me/biradrags)
+Telegram: [@bira_drags](https://t.me/bira_drags)
